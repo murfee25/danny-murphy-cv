@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Danny Murphy | Full Stack Developer</title>
+    <title>Danny Murphy | Senior & Principal Software Engineer</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <style>
@@ -14,6 +14,10 @@
         .job-card { transition: all 0.3s ease; }
         .job-card:hover { transform: translateY(-4px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1); }
         details summary { cursor: pointer; }
+        @media print {
+            .no-print { display: none !important; }
+            .section { opacity: 1 !important; transform: none !important; }
+        }
     </style>
 </head>
 <body class="bg-gray-50 dark:bg-gray-950 text-gray-900 dark:text-gray-100">
@@ -23,14 +27,15 @@
         <header class="flex flex-col md:flex-row justify-between items-start gap-6 mb-12">
             <div>
                 <h1 class="text-5xl md:text-6xl font-bold tracking-tight">Danny Murphy</h1>
-                <p class="text-2xl md:text-3xl text-blue-600 dark:text-blue-400 mt-2">Full Stack Developer</p>
+                <p class="text-2xl md:text-3xl text-blue-600 dark:text-blue-400 mt-2 font-medium">Senior & Principal Software Engineer</p>
+                <p class="text-base md:text-lg text-gray-600 dark:text-gray-400 mt-1 font-medium">.NET / C# • Cloud • Agentic Engineering</p>
                 <div class="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm">
-                    <div>📍 Reading, UK</div>
+                    <div>📍 Charvil, Reading, RG10 9QF</div>
                     <div>📱 +44 (0) 7810711008</div>
                     <div>✉️ <a href="mailto:murfee25@yahoo.co.uk" class="hover:underline">murfee25@yahoo.co.uk</a></div>
                 </div>
             </div>
-            <div class="flex gap-4">
+            <div class="flex gap-4 no-print">
                 <button onclick="window.print()" 
                         class="px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white rounded-2xl flex items-center gap-3 transition-all">
                     <i class="fas fa-download"></i>
@@ -47,207 +52,49 @@
         <section class="section mb-12">
             <h2 class="text-3xl font-semibold mb-4">Profile</h2>
             <p class="text-lg leading-relaxed text-gray-700 dark:text-gray-300">
-                A highly skilled IT professional with extensive experience in designing and developing high-level technical solutions. 
-                Proficient in full development life-cycle and equipped with strong analytical, problem-solving, and communication skills.
+                Hands-on Senior & Principal Software Engineer with 20+ years of experience building, modernising, and owning production systems end-to-end. Strong track record in C#/.NET Core, cloud-native microservices, and legacy-to-modern migrations, combined with practical, production-tested experience in agentic software engineering. Experienced in establishing shared repository-level agent workflows—including custom agents, rules, reusable skills, TDD enforcement, and deterministic guardrail hooks—to accelerate delivery while maintaining strict code quality.
             </p>
         </section>
 
-        <!-- Selected Achievements -->
+        <!-- Key Alignment Highlights -->
         <section class="section mb-12">
-            <h2 class="text-3xl font-semibold mb-6">Selected Achievements</h2>
-            <ul class="grid grid-cols-1 md:grid-cols-2 gap-4 text-[15.5px]">
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Contributing to redevelopment of Parliament application (replacing legacy STAR DB) with Postgres, Elasticsearch, NestJS, React, GitLab CI/CD & Terraform on Hetzner <span class="text-blue-600 dark:text-blue-400">(Glomas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Implemented Keycloak as replacement identity provider for products <span class="text-blue-600 dark:text-blue-400">(Glomas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Implemented scraping pipelines for German and EU laws <span class="text-blue-600 dark:text-blue-400">(Glomas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Implemented Auth0 for authentication, and updated UI for inline text annotation with multiple categories <span class="text-blue-600 dark:text-blue-400">(Insaas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Implemented scalable browser automation for web scraping in GCP Cloud functions <span class="text-blue-600 dark:text-blue-400">(Insaas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Development of 2 Custom Community Visualisations for Google Data Studio using SigmaJs and 3d-force-graph <span class="text-blue-600 dark:text-blue-400">(Insaas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>IaC provisioning of certain GCP resources using Pulumi <span class="text-blue-600 dark:text-blue-400">(Insaas)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Redevelopment of Retail Intelligence using .NET core microservices, Azure DevOps, Docker, and Kubernetes <span class="text-blue-600 dark:text-blue-400">(GFK)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Merged Chrome and Firefox extensions into a single codebase using Angular <span class="text-blue-600 dark:text-blue-400">(GfK OPI)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Upgraded ElasticSearch cluster to 5.x & migrated to NEST and ElasticSearch Client APIs <span class="text-blue-600 dark:text-blue-400">(GfK OPI)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Led the redevelopment of teeofftimes.co.uk using EPiServer CMS <span class="text-blue-600 dark:text-blue-400">(Golfbreaks)</span></li>
-                <li class="flex gap-3"><span class="text-emerald-500 mt-1">▸</span>Automated build and deployment processes using TeamCity <span class="text-blue-600 dark:text-blue-400">(Golfbreaks)</span></li>
-            </ul>
-        </section>
-
-        <!-- Skills -->
-        <section class="section mb-12">
-            <h2 class="text-3xl font-semibold mb-6">Key Skills</h2>
-            <div class="grid md:grid-cols-3 gap-6">
+            <h2 class="text-3xl font-semibold mb-6">Key Alignment Highlights</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <h3 class="font-semibold text-lg mb-4 text-blue-600 dark:text-blue-400">Programming</h3>
-                    <p class="leading-relaxed">C#, Python, NodeJS, ASP.NET Core, Angular, React, TypeScript, GraphQL, PowerShell</p>
+                    <h3 class="font-semibold text-lg mb-2 text-blue-600 dark:text-blue-400">Agentic Engineering & Quality Guardrails</h3>
+                    <p class="text-[15.2px] leading-relaxed text-gray-700 dark:text-gray-300">
+                        Co-designed and shared repository-level agentic workflows at Glomas using Claude Code, featuring custom agents, rules, reusable skills, automated TDD test-first generation, and guardrail hooks across the engineering team.
+                    </p>
                 </div>
                 <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <h3 class="font-semibold text-lg mb-4 text-blue-600 dark:text-blue-400">Databases</h3>
-                    <p class="leading-relaxed">BigQuery, Postgres, Firestore, SQL Server, Elasticsearch, MongoDB</p>
+                    <h3 class="font-semibold text-lg mb-2 text-blue-600 dark:text-blue-400">Legacy Modernisation & Individual Ownership</h3>
+                    <p class="text-[15.2px] leading-relaxed text-gray-700 dark:text-gray-300">
+                        Repeatedly led and delivered migrations off legacy platforms—including replacing legacy STAR DB systems at Glomas (re-architecting onto a reusable modern stack for the Libraries application), transitioning C/C++ Accounts Production modules to C# .NET at IRIS, and leading the redevelopment of teeofftimes.co.uk at Golfbreaks.
+                    </p>
                 </div>
                 <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <h3 class="font-semibold text-lg mb-4 text-blue-600 dark:text-blue-400">Tools & Cloud</h3>
-                    <p class="leading-relaxed">Docker, Kubernetes, Terraform, Pulumi, GitHub Actions, GitLab CI/CD, Azure DevOps, GCP</p>
+                    <h3 class="font-semibold text-lg mb-2 text-blue-600 dark:text-blue-400">.NET & C# Engineering</h3>
+                    <p class="text-[15.2px] leading-relaxed text-gray-700 dark:text-gray-300">
+                        Extensive hands-on experience designing and building C# and ASP.NET Core microservices, Web APIs, and MVC applications across Insaas, Thames Water, Audatex UK, Artesian Solutions, GfK OPI, and IRIS.
+                    </p>
+                </div>
+                <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
+                    <h3 class="font-semibold text-lg mb-2 text-blue-600 dark:text-blue-400">Cloud-Native & Azure Experience</h3>
+                    <p class="text-[15.2px] leading-relaxed text-gray-700 dark:text-gray-300">
+                        Hands-on Azure experience spanning Azure DevOps, Azure Service Bus, and Azure Kubernetes environments, complemented by recent cloud-native PaaS delivery on GCP (Cloud Run, Cloud Run Functions, BigQuery, Secret Manager, Airflow/Dataflow) and Hetzner Cloud with Terraform and Pulumi.
+                    </p>
                 </div>
             </div>
         </section>
 
-        <!-- Professional Experience -->
+        <!-- Technical Skills -->
         <section class="section mb-12">
-            <h2 class="text-3xl font-semibold mb-8">Professional Experience</h2>
-            
-            <div class="space-y-10">
-
-                <div class="job-card bg-white dark:bg-gray-900 p-7 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-xl font-semibold">Glomas GmbH — Full Stack Developer</h3>
-                            <p class="text-blue-600 dark:text-blue-400">August 2024 – Present</p>
-                        </div>
-                    </div>
-                    <ul class="mt-5 space-y-3 list-disc pl-5 text-[15.2px]">
-                        <li>Contributing to redevelopment of Parliament application replacing legacy STAR database as document management system, using Postgres, Elasticsearch, NestJS, React, GitLab CI/CD & Terraform on Hetzner</li>
-                        <li>Implemented Keycloak as replacement identity provider with SAML, OIDC, LDAP & SCIM</li>
-                        <li>Automated pipelines to scrape German and EU laws from the internet and stream into master dataset on MongoDB</li>
-                    </ul>
+            <h2 class="text-3xl font-semibold mb-6">Technical Skills</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
+                    <h3 class="font-semibold text-lg mb-4 text-blue-600 dark:text-blue-400">Languages & Frameworks</h3>
+                    <p class="leading-relaxed text-[15px]">C#, ASP.NET Core, TypeScript, Node.js, NestJS, React, Angular, Python, GraphQL, PowerShell</p>
                 </div>
-
-                <div class="job-card bg-white dark:bg-gray-900 p-7 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-xl font-semibold">Insaas GmbH — Principal Engineer</h3>
-                            <p class="text-blue-600 dark:text-blue-400">April 2022 – July 2024</p>
-                        </div>
-                    </div>
-                    <ul class="mt-5 space-y-3 list-disc pl-5 text-[15.2px]">
-                        <li>Automated pipelines for data acquisition, cleaning, and LLM analysis in GCP using Cloud Composer, Dataflow and Cloud Functions</li>
-                        <li>Maintained and enhanced ML Annotator Web App (Angular, NodeJS backend)</li>
-                        <li>Developed Micro Web APIs (C# ASP.NET Core) and Feedback Web App (C# ASP.NET Core MVC)</li>
-                        <li>Created scalable browser automation using Puppeteer in GCP Cloud Functions</li>
-                        <li>Created custom visualisations for Google Data Studio and used Pulumi for IaC</li>
-                    </ul>
-                </div>
-
-                <div class="job-card bg-white dark:bg-gray-900 p-7 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-xl font-semibold">Thames Water — Senior Software Engineer</h3>
-                            <p class="text-blue-600 dark:text-blue-400">April 2021 – April 2022</p>
-                        </div>
-                    </div>
-                    <ul class="mt-5 space-y-3 list-disc pl-5 text-[15.2px]">
-                        <li>Enhanced user journeys using .NET Core microservices and React micro-frontends with Sitecore CMS</li>
-                        <li>Created C# web APIs and React components with SAP integrations</li>
-                        <li>Worked in Kubernetes hosting environment in Azure</li>
-                    </ul>
-                </div>
-
-                <div class="job-card bg-white dark:bg-gray-900 p-7 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-xl font-semibold">Audatex UK — Senior Software Engineer</h3>
-                            <p class="text-blue-600 dark:text-blue-400">October 2019 – April 2021</p>
-                        </div>
-                    </div>
-                    <ul class="mt-5 space-y-3 list-disc pl-5 text-[15.2px]">
-                        <li>Delivered new features using .NET Core Web API microservices, RabbitMQ, Azure Service Bus, SQL & PostgreSQL</li>
-                        <li>Implemented CI/CD pipelines using Azure DevOps and Octopus Deploy</li>
-                    </ul>
-                </div>
-
-                <div class="job-card bg-white dark:bg-gray-900 p-7 rounded-3xl border border-gray-200 dark:border-gray-800">
-                    <div class="flex justify-between items-start">
-                        <div>
-                            <h3 class="text-xl font-semibold">GfK OPI — Senior Web Developer</h3>
-                            <p class="text-blue-600 dark:text-blue-400">March 2016 – May 2019</p>
-                        </div>
-                    </div>
-                    <ul class="mt-5 space-y-3 list-disc pl-5 text-[15.2px]">
-                        <li>Full stack development of Retail Intelligence platform using Elasticsearch, ASP.NET MVC and JavaScript</li>
-                        <li>Merged Chrome and Firefox extensions into a single Angular codebase</li>
-                        <li>Upgraded Elasticsearch cluster to 5.x and migrated to NEST client</li>
-                    </ul>
-                </div>
-
-                <!-- Earlier Experience -->
-                <div class="mt-12">
-                    <h3 class="text-2xl font-semibold mb-6 text-gray-600 dark:text-gray-400">Earlier Experience</h3>
-                    
-                    <details class="group job-card bg-white dark:bg-gray-900 rounded-3xl border border-gray-200 dark:border-gray-800 mb-4">
-                        <summary class="p-7 flex justify-between items-center text-lg font-medium">
-                            Golfbreaks.com — Senior Web Developer <span class="text-sm text-gray-500">(Mar 2013 – Mar 2016)</span>
-                        </summary>
-                        <div class="px-7 pb-7 text-[15.2px]">
-                            <ul class="space-y-3 list-disc pl-5">
-                                <li>Led redevelopment of teeofftimes.co.uk using EPiServer CMS</li>
-                                <li>Developed Golfbreaks Scandinavian sites</li>
-                                <li>Automated build and deployment processes using TeamCity</li>
-                            </ul>
-                        </div>
-                    </details>
-
-                    <details class="group job-card bg-white dark:bg-gray-900 rounded-3xl border border-gray-200 dark:border-gray-800 mb-4">
-                        <summary class="p-7 flex justify-between items-center text-lg font-medium">
-                            TPoint Solutions Ltd — Solutions Developer <span class="text-sm text-gray-500">(Jun 2012 – Mar 2013)</span>
-                        </summary>
-                        <div class="px-7 pb-7 text-[15.2px]">
-                            <ul class="space-y-3 list-disc pl-5">
-                                <li>Developed web-based products like CRM and Campaign Manager</li>
-                                <li>Created the Campaign script designer (WinForms)</li>
-                            </ul>
-                        </div>
-                    </details>
-
-                    <details class="group job-card bg-white dark:bg-gray-900 rounded-3xl border border-gray-200 dark:border-gray-800">
-                        <summary class="p-7 flex justify-between items-center text-lg font-medium">
-                            IRIS Accountancy Solutions — Senior Software Engineer <span class="text-sm text-gray-500">(Nov 2004 – Jun 2012)</span>
-                        </summary>
-                        <div class="px-7 pb-7 text-[15.2px]">
-                            <ul class="space-y-3 list-disc pl-5">
-                                <li>Contributed to NextGen project developing web-based solutions for IRIS tax products</li>
-                                <li>Transitioned Accounts Production product from legacy C/C++ to C# .NET modules</li>
-                                <li>Liaised with Principal Architect as part of Virtual Architect team</li>
-                            </ul>
-                        </div>
-                    </details>
-                </div>
-            </div>
-        </section>
-
-        <!-- Education -->
-        <section class="section">
-            <h2 class="text-3xl font-semibold mb-6">Education & Certifications</h2>
-            <div class="bg-white dark:bg-gray-900 p-8 rounded-3xl border border-gray-200 dark:border-gray-800">
-                <p class="font-semibold text-lg">BSc (Hons) Computer Applications</p>
-                <p class="text-gray-600 dark:text-gray-400">MTU (Cork Institute of Technology), Cork, Ireland — 2001</p>
-                <div class="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
-                    <div><strong>MCTS:</strong> .NET 3.5 Windows Presentation Foundation (2010)</div>
-                    <div><strong>MCP/MCTS:</strong> .NET 2.0 Windows & Distributed Applications (2008)</div>
-                </div>
-            </div>
-        </section>
-    </div>
-
-    <footer class="text-center py-12 text-sm text-gray-500 dark:text-gray-400">
-        © 2026 Danny Murphy • References available on request
-    </footer>
-
-    <script>
-        // Scroll Animations
-        const sections = document.querySelectorAll('.section');
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) entry.target.classList.add('visible');
-            });
-        }, { threshold: 0.1 });
-        sections.forEach(section => observer.observe(section));
-
-        // Dark Mode Toggle
-        const toggle = document.getElementById('theme-toggle');
-        const icon = toggle.querySelector('i');
-        toggle.addEventListener('click', () => {
-            document.documentElement.classList.toggle('dark');
-            icon.classList.toggle('fa-moon');
-            icon.classList.toggle('fa-sun');
-        });
-    </script>
-</body>
-</html>
+                <div class="bg-white dark:bg-gray-900 p-6 rounded-3xl border border-gray-200 dark:border-gray-800">
+                    <h3 class="font-semibold text-lg mb-4 text-blue-600 dark:text-blue-400">Agentic & AI Engineering</h3>
+                    <p class="leading-relaxed text-[15px]">Claude Code, Custom Agents, Repo-Level Rules & Skills, TDD Agent Workflows
